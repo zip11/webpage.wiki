@@ -12,4 +12,4 @@ SciTE4AutoHotkey
 
 github  windows上传修改
 
-![sc](https://github.com/zip11/webpage/blob/master/image/github.png)
+![sc](/image/github.png)
