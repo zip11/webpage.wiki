@@ -9,3 +9,7 @@ SciTE4AutoHotkey
 [Signal加密聊天软件](https://signal.org/android/apk/)
 
 [亿寻   -百度网盘加速下载软件](https://yixun.writeas.com/yi-xun-pro)
+
+github  windows上传修改
+
+![sc](image/github.png)
